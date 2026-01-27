@@ -4,10 +4,6 @@ import com.xoslu.tech.productsmanagementjavafx.config.DB;
 import com.xoslu.tech.productsmanagementjavafx.entities.User;
 import com.xoslu.tech.productsmanagementjavafx.services.UserService;
 import com.xoslu.tech.productsmanagementjavafx.tools.Utils;
-import jdk.jshell.execution.Util;
-import org.mindrot.jbcrypt.BCrypt;
-
-import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 
